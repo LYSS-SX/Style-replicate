@@ -1,0 +1,4 @@
+interface:
+  display_name: "高一致性场景反推与控图生成"
+  short_description: "将场景参考图拆解为保留新主体特征的中文控图提示词"
+  default_prompt: "使用 $high-fidelity-scene-reconstruction 分析我上传的场景参考图，并输出可直接使用的中文控图提示词。"
